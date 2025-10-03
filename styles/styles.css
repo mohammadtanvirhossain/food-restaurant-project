@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* font-family: "Work Sans", sans-serif; */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.btn-container {
+    text-align: center;
+}
+
+.btn {
+    padding: 16.8px 25.6px 16.8px 25.6px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-size: 16px;
+    font-weight: 480;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 8px;
+    background: rgba(82, 195, 3, 1);
+    border: none;
+    cursor: pointer;
+}
+
+/* Hero Section */
+
+#hero {
+    height: 735.2px;
+    background-image: linear-gradient(0deg,
+            rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1),
+            rgba(16, 16, 16, 0) 100%),
+        url('../assets/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#hero .hero-content {
+    width: 818.4px;
+    margin: 0 auto;
+}
+
+#hero .hero-content .subtitle {
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-size: 25.6px;
+    font-weight: 480;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+#hero .hero-content .title {
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-size: 51.2px;
+    font-weight: 560;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+#hero .hero-content .description {
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-size: 14.4px;
+    font-weight: 400;
+    line-height: 22.4px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.7;
+    margin-bottom: 32px;
+}
+
+/* Card-Box Section */
+
+#card-box {
+    width: 1056px;
+    margin: 133.6px auto;
+}
+
+#card-box .container .info {
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 38.4px;
+    font-weight: 560;
+    line-height: 51.2px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+#card-box .container .info .title {
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+#card-box .container .info .subtitle {
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 19.2px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.card-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-family: Work Sans;
+}
+
+.card {
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card .iamge-box {
+    width: 250px;
+}
+
+.card .image-box img {
+    width: 100%;
+}
+
+.card .shop {
+    background-color: aqua;
+    padding: 11.2px 25.6px 11.2px 25.6px;
+    border-radius: 8px;
+    background: rgba(82, 195, 3, 0.15);
+}
+
+/* Footer Section */
+
+#footer .footer-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:1536px;
+    height:536.8px;
+    margin:0 auto;
+}
+
+#footer .footer-content .footer-details{
+    text-align: center;
+    padding: 20px;
+}
+
+#footer .footer-content .footer-details .title{
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+#footer .footer-content .footer-details .sub-title{
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 19.2px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+    padding:20px;
+}
